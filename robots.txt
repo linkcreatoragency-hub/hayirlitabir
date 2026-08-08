@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://www.hayirlitabir.net/sitemap.xml
+# hayirlitabir.net
