@@ -1,0 +1,15 @@
+{
+  "name": "Hayırlı Tabir",
+  "short_name": "Hayırlı Tabir",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#1f6f54",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
